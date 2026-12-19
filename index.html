@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BR Bucks | Tabela de preços</title>
+<meta name="claude:search" content="Página da loja BR Bucks com a tabela de preços de Robux em reais, o passo a passo de compra por Pix e o botão para entrar no servidor do Discord. Visual preto e verde, parecido com um banner de loja de Roblox.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#06140b; --card:#0d2314; --line:#1b4a2a; --text:#eaf7ee; --muted:#9bb8a4; --green:#3dea68; --on-green:#04200d;
+  color-scheme:dark;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:light){
+  :root:not([data-theme="dark"]){--bg:#f1faf3; --card:#ffffff; --line:#bfe3c9; --text:#0b2314; --muted:#436350; --green:#0f9e3a; --on-green:#ffffff; color-scheme:light;}
+}
+:root[data-theme="dark"]{--bg:#06140b; --card:#0d2314; --line:#1b4a2a; --text:#eaf7ee; --muted:#9bb8a4; --green:#3dea68; --on-green:#04200d;}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Manrope",system-ui,sans-serif;line-height:1.55}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{padding:56px 0 36px;border-bottom:1px solid var(--line)}
+h1{font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:clamp(64px,17vw,140px);line-height:.92;margin:0;letter-spacing:.01em;color:var(--green);text-shadow:0 0 28px color-mix(in srgb,var(--green) 40%,transparent)}
+h1 span{display:block;color:var(--text);text-shadow:none}
+.lead{max-width:46ch;color:var(--muted);font-size:18px;margin:20px 0 26px}
+.btn{display:inline-block;background:var(--green);color:var(--on-green);font-weight:800;text-decoration:none;padding:13px 22px;border-radius:10px;border:0;font-size:16px;cursor:pointer}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+section{padding:44px 0}
+h2{font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:clamp(30px,6vw,44px);margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 22px}
+.list{display:grid;grid-template-columns:1fr;gap:0 28px;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:6px 18px}
+@media(min-width:720px){.list{grid-template-columns:1fr 1fr}}
+.row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.row b{font-size:17px;flex:1}
+.row .price{font-weight:800;color:var(--green);font-variant-numeric:tabular-nums}
+.row a{font-size:14px;font-weight:800;color:var(--text);text-decoration:none;border:1px solid var(--line);padding:7px 12px;border-radius:8px}
+.row a:hover{border-color:var(--green);color:var(--green)}
+ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:14px;max-width:62ch}
+ol.steps li{counter-increment:s;display:flex;gap:14px}
+ol.steps li::before{content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--green);color:var(--on-green);font-weight:800;display:grid;place-items:center}
+.safe{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--green);border-radius:12px;padding:18px 20px;max-width:62ch}
+.safe p{margin:0 0 8px}.safe p:last-child{margin:0}
+details{border-bottom:1px solid var(--line);padding:14px 0;max-width:62ch}
+summary{font-weight:800;cursor:pointer}
+details p{color:var(--muted);margin:10px 0 0}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}
+.row .buy{font:inherit;font-size:14px;font-weight:800;color:var(--text);background:none;border:1px solid var(--line);padding:7px 12px;border-radius:8px;cursor:pointer}
+.row .buy:hover{border-color:var(--green);color:var(--green)}
+.row .buy:focus-visible,dialog button:focus-visible,dialog input:focus-visible,dialog textarea:focus-visible,dialog a:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+dialog{width:min(420px,calc(100% - 32px));max-height:calc(100% - 32px);overflow:auto;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:16px;padding:22px}
+dialog::backdrop{background:rgba(0,0,0,.72)}
+dialog h3{font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:28px;margin:0}
+dialog .tot{color:var(--green);font-weight:800;margin:2px 0 14px}
+dialog button{font:inherit;font-weight:800}
+#qr{display:block;width:210px;height:210px;margin:0 auto 14px;background:#fff;border-radius:10px;image-rendering:pixelated}
+dialog label{display:block;font-weight:800;margin:14px 0 6px}
+dialog textarea,dialog input{width:100%;font:inherit;font-size:15px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+dialog textarea{height:74px;resize:none;word-break:break-all;font-size:12px}
+dialog .acts{display:grid;gap:10px;margin-top:14px}
+dialog .btn{text-align:center;width:100%}
+dialog .ghost{background:none;color:var(--text);border:1px solid var(--line)}
+#msg{min-height:1.4em;margin:8px 0 0;font-size:14px;color:var(--muted)}
+.note{font-size:14px;color:var(--muted);margin:12px 0 0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>BR<span>BUCKS</span></h1>
+  <p class="lead">Veja os valores, pague por Pix e receba o seu código com atendimento pelo ticket no Discord.</p>
+  <a class="btn" id="join" href="#" rel="noopener">Entrar no Discord</a>
+</div></header>
+
+<main class="wrap">
+<section id="precos">
+  <h2>Tabela de preços</h2>
+  <p class="sub">Toque em Comprar para pagar por Pix.</p>
+  <div class="list" id="list"></div>
+</section>
+
+<section id="como">
+  <h2>Como comprar</h2>
+  <p class="sub">Leva poucos minutos.</p>
+  <ol class="steps">
+    <li><span>Escolha a quantidade na tabela e toque em Comprar.</span></li>
+    <li><span>Escaneie o QR Code ou copie o código do Pix e pague no app do seu banco.</span></li>
+    <li><span>Digite o seu e-mail, copie o pedido e envie no ticket do Discord com o comprovante.</span></li>
+    <li><span>Depois da conferência, a equipe envia o seu código.</span></li>
+    <li><span>Resgate o código no site oficial do Roblox, em roblox.com/redeem.</span></li>
+  </ol>
+</section>
+
+<section id="resgate">
+  <h2>Resgate de códigos</h2>
+  <p class="sub">Recebeu o seu código? Resgate assim.</p>
+  <ol class="steps">
+    <li><span>Abra o site oficial do Roblox em roblox.com/redeem.</span></li>
+    <li><span>Entre na sua conta do Roblox.</span></li>
+    <li><span>Digite o código que recebemos por e-mail no campo indicado.</span></li>
+    <li><span>Toque em Resgatar. O valor aparece na sua conta logo depois.</span></li>
+  </ol>
+  <p class="sub" style="margin-top:16px">Deu erro ao resgatar? Abra um ticket no Discord e mande um print, cobrindo parte do código.</p>
+</section>
+
+<section id="seguranca">
+  <h2>Compre com segurança</h2>
+  <div class="safe">
+    <p>A equipe nunca pede a sua senha nem o login do Roblox.</p>
+    <p>Não mostre o seu código para ninguém e cubra-o se postar print.</p>
+    <p>O atendimento acontece só pelo ticket no servidor.</p>
+  </div>
+</section>
+
+<section id="duvidas">
+  <h2>Dúvidas</h2>
+  <details><summary>Como pago?</summary><p>Por Pix. A página mostra o QR Code e o código copia e cola.</p></details>
+  <details><summary>Quanto tempo leva a entrega?</summary><p>O prazo é combinado no ticket, depois que a equipe confere o pagamento.</p></details>
+  <details><summary>Preciso de ajuda com o resgate.</summary><p>Abra um ticket no canal de atendimento e a equipe te guia.</p></details>
+</section>
+</main>
+
+<footer><div class="wrap">BR Bucks. Loja independente, sem ligação com a Roblox Corporation.</div></footer>
+
+<dialog id="dlg" aria-labelledby="dt">
+  <h3 id="dt">Pagar com Pix</h3>
+  <p class="tot" id="tot"></p>
+  <img id="qr" alt="QR Code do Pix">
+  <label for="code">Pix copia e cola</label>
+  <textarea id="code" readonly></textarea>
+  <div class="acts"><button class="btn" id="cpCode" type="button">Copiar código do Pix</button></div>
+  <label for="mail">Seu e-mail, para receber o código</label>
+  <input id="mail" type="email" autocomplete="email" inputmode="email" placeholder="voce@email.com">
+  <p id="msg" role="status"></p>
+  <div class="acts">
+    <button class="btn" id="cpOrder" type="button">Copiar pedido</button>
+    <a class="btn ghost" id="tk" href="#" rel="noopener" target="_blank">Abrir o Discord e enviar o comprovante</a>
+    <button class="btn ghost" id="close" type="button">Fechar</button>
+  </div>
+  <p class="note">Depois de pagar, cole o pedido no ticket e envie o comprovante. A equipe confere o pagamento e manda o código para o seu e-mail.</p>
+</dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+const DISCORD_URL = "https://discord.gg/RNndjexhXN";
+const PIX = {key:"e576a058-35ed-47c6-bb2d-af9c59c662fd", name:"BR BUCKS", city:"SAO PAULO"};
+const PRECOS = [
+  [10,1.00],[20,1.85],[30,2.75],[40,3.20],[50,3.50],[100,7.99],[150,10.00],[200,13.99],[251,16.99],[300,19.99],[400,24.99],
+  [415,25.99],[500,29.50],[600,37.99],[800,50.99],[1000,58.59],[1200,75.52],[1300,80.52],[1500,93.55],[1700,110.00],[2000,125.00]
+];
+const brl = v => v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+document.getElementById("join").href = DISCORD_URL;
+document.getElementById("list").innerHTML = PRECOS.map(([q,p]) =>
+  `<div class="row"><b>${q.toLocaleString("pt-BR")} Robux</b><span class="price">${brl(p)}</span><button class="buy" type="button" data-q="${q}" data-p="${p}">Comprar</button></div>`
+).join("");
+
+const tlv = (id,v) => id + String(v.length).padStart(2,"0") + v;
+function crc16(s){let c=0xFFFF;for(let i=0;i<s.length;i++){c^=s.charCodeAt(i)<<8;for(let j=0;j<8;j++)c=(c&0x8000)?((c<<1)^0x1021)&0xFFFF:(c<<1)&0xFFFF;}return c.toString(16).toUpperCase().padStart(4,"0");}
+function pixPayload(v){
+  const acc = tlv("00","br.gov.bcb.pix") + tlv("01",PIX.key);
+  const p = tlv("00","01") + tlv("26",acc) + tlv("52","0000") + tlv("53","986") + tlv("54",v.toFixed(2)) + tlv("58","BR") + tlv("59",PIX.name.slice(0,25)) + tlv("60",PIX.city.slice(0,15)) + tlv("62",tlv("05","***")) + "6304";
+  return p + crc16(p);
+}
+const $ = id => document.getElementById(id);
+const dlg = $("dlg");
+let cur = null;
+$("list").addEventListener("click", e => {
+  const b = e.target.closest(".buy"); if(!b) return;
+  cur = {q:+b.dataset.q, p:+b.dataset.p};
+  const payload = pixPayload(cur.p);
+  const qr = qrcode(0,"M"); qr.addData(payload); qr.make();
+  $("qr").src = qr.createDataURL(6,2);
+  $("code").value = payload;
+  $("tot").textContent = cur.q.toLocaleString("pt-BR") + " Robux por " + brl(cur.p);
+  $("msg").textContent = PIX.key.startsWith("SUA-") ? "Atenção: a chave Pix da loja ainda não foi configurada." : "";
+  dlg.showModal();
+});
+async function copy(t, ok){ try{ await navigator.clipboard.writeText(t); $("msg").textContent = ok; }catch(_){ $("msg").textContent = "Não consegui copiar. Segure o texto e copie na mão."; } }
+$("cpCode").onclick = () => copy($("code").value, "Código do Pix copiado.");
+$("cpOrder").onclick = () => {
+  const m = $("mail").value.trim();
+  if(!/^\S+@\S+\.\S+$/.test(m)){ $("msg").textContent = "Digite um e-mail válido para receber o código."; $("mail").focus(); return; }
+  copy("Pedido BR Bucks: " + cur.q + " Robux, " + brl(cur.p) + ". E-mail para o código: " + m + ". Segue o comprovante do Pix.", "Pedido copiado. Cole no ticket do Discord e anexe o comprovante.");
+};
+$("tk").href = DISCORD_URL;
+$("close").onclick = () => dlg.close();
+dlg.addEventListener("click", e => { if(e.target === dlg) dlg.close(); });
+</script>
+</body>
+</html>
